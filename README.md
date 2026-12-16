@@ -2,9 +2,9 @@
 
 Click below for live demos, and author your own via the API.
 
-<a href="https://cdn.rawgit.com/portsmouth/gravy/v1.0.2/exampleScenes/pointmass.html"><img src="./docs/screenshots/pointmass_thumb.png" width="440"/></a><a href="https://cdn.rawgit.com/portsmouth/gravy/v1.0.2/exampleScenes/1mass.html"><img src="./docs/screenshots/1mass_thumb.png" width="440"/></a>
-<a href="https://cdn.rawgit.com/portsmouth/gravy/v1.0.2/exampleScenes/2mass.html"><img src="./docs/screenshots/2mass_thumb.png" width="440"/></a><a href="https://cdn.rawgit.com/portsmouth/gravy/v1.0.2/exampleScenes/4mass.html"><img src="./docs/screenshots/4mass_thumb.png" width="440"/></a>
-<a href="https://cdn.rawgit.com/portsmouth/gravy/v1.0.2/exampleScenes/noise.html"><img src="./docs/screenshots/noise_thumb.png" width="440"/></a><a href="https://cdn.rawgit.com/portsmouth/gravy/v1.0.2/exampleScenes/disk.html"><img src="./docs/screenshots/disk_thumb.png" width="440"/></a>
+<a href="https://jamportz.github.io/gravy/exampleScenes/pointmass.html"><img src="./docs/screenshots/pointmass_thumb.png" width="440"/></a><a href="https://jamportz.github.io/gravy/exampleScenes/1mass.html"><img src="./docs/screenshots/1mass_thumb.png" width="440"/></a>
+<a href="https://jamportz.github.io/gravy/exampleScenes/2mass.html"><img src="./docs/screenshots/2mass_thumb.png" width="440"/></a><a href="https://jamportz.github.io/gravy/exampleScenes/4mass.html"><img src="./docs/screenshots/4mass_thumb.png" width="440"/></a>
+<a href="https://jamportz.github.io/gravy/exampleScenes/noise.html"><img src="./docs/screenshots/noise_thumb.png" width="440"/></a><a href="https://jamportz.github.io/gravy/exampleScenes/disk.html"><img src="./docs/screenshots/disk_thumb.png" width="440"/></a>
 
 UI controls:
  - left-click mouse to rotate, right-click mouse to pan
@@ -34,7 +34,7 @@ There is an experimental system for visualizing with color bands the "time delay
 
 Note that authoring a demo requires nothing more than the external javascript link
 ```html
-<script src="https://rawgit.com/portsmouth/gravy/v1.0.2/js/compiled/gravy.min.js"></script>
+<script src="https://cdn.jsdelivr.net/gh/jamportz/gravy@v1.0.2/js/compiled/gravy.min.js"></script>
 ```
 So demos can be hosted anywhere, e.g. in your own GitHub repo and served via RawGit.
 

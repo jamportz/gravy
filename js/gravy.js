@@ -379,7 +379,7 @@ Gravy.prototype.onClick = function(event)
 {
 	if (this.onGravyLink) 
 	{
-    	window.location = "https://github.com/portsmouth/gravy";
+    	window.location = "https://github.com/jamportz/gravy";
     }
     if (this.onUserLink) 
 	{
